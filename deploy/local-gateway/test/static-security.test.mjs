@@ -451,7 +451,7 @@ test('secret scanning update results use the same redaction as alert reads', () 
 
 
 test('shared gateway image remains local-only and secret import preserves the upstream', () => {
-  assert.match(compose, /image: dockerlocal-gateway:node-26\.13\.1-r2\s+pull_policy: never/);
+  assert.match(compose, /image: dockerlocal-gateway:node-26\.15\.0-r3\s+pull_policy: never/);
   assert.match(runner, /up -d github-mcp/);
   assert.match(runner, /up -d --no-deps --force-recreate github-gateway/);
 });
